@@ -1,3 +1,11 @@
 scripts/
 logs/
 received/
+push_archives/
+config.local.json
+tools/
+group_registry/tracked_groups.local.json
+message_exports_json/
+message_exports/
+media_exports/
+__pycache__/

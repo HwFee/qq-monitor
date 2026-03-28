@@ -1,0 +1,14 @@
+{
+  "qq_num": "你的QQ号",
+  "class_groups": [
+    "123456789"
+  ],
+  "server_ip": "127.0.0.1",
+  "server_user": "your-user",
+  "server_path": "/home/your-user/receive",
+  "ssh_key": "~/.ssh/id_rsa",
+  "ssh_port": 22,
+  "server_append_file": "/home/your-user/receive/messages.jsonl",
+  "server_group_ref_file": "/home/your-user/receive/group_reference.json",
+  "real_nt_db_dir": ""
+}
