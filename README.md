@@ -134,6 +134,32 @@ python .\qq_monitor.py --local-only
 - 本地端额外保存当天完整副本
 - 首次运行或状态缺失时，会自动补齐当天消息窗口
 
+## 第三方来源与许可证
+
+本项目中“QQ 数据库密钥获取”相关实现为简化脚本，来源与参考自以下开源项目：
+
+- 上游项目: [QQBackup/qq-win-db-key](https://github.com/QQBackup/qq-win-db-key)
+- 参考内容: Windows / NTQQ 密钥提取相关脚本与文档
+
+上游项目在其 `LICENSE` 中声明为“非商用开源协议”（包含署名与非商用等要求）。为保持合规，请在你分发本项目或相关修改版本时至少满足：
+
+- 保留上游作者信息与项目地址
+- 明确标注你修改过的内容与日期
+- 不得将上游代码或其修改版本用于商业用途
+- 同步附带上游许可证文本，或在发布页提供上游 `LICENSE` 的清晰可访问链接
+
+上游许可证与声明请以其仓库原文为准：
+
+- 许可证: [QQBackup/qq-win-db-key/LICENSE](https://github.com/QQBackup/qq-win-db-key/blob/master/LICENSE)
+- 仓库首页声明: [QQBackup/qq-win-db-key](https://github.com/QQBackup/qq-win-db-key)
+
+本项目与上游项目仅为“参考与致谢”关系，不代表任何官方隶属、担保或背书。
+
+为便于审计与发布，本项目额外提供：
+
+- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md): 第三方组件、来源、许可证与义务清单
+- [COMPLIANCE_CHECKLIST.md](COMPLIANCE_CHECKLIST.md): 发布前开源合规检查项
+
 ## 免责声明
 
 请仅在你有权访问和处理相关 QQ 数据的前提下使用本项目，并自行确保符合你所在地区和组织的法律、政策与隐私要求。
